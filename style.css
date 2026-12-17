@@ -5,7 +5,7 @@
  Author:       Bridget Hornsby & Weston Gentry
  Author URI:   https://www.utc.edu/
  Template:     genesis
- Version:      2.13
+ Version:      2.14
  License:      GNU General Public License v2 or later
  License URI:  http://www.gnu.org/licenses/gpl-2.0.html
  Tags:         light-only, left-sidebar, full-width, right-sidebar, responsive-layout, accessibility-ready, onboarding available
@@ -586,10 +586,10 @@ a.a2a_i:hover,
 .a2a_wide a:hover {
 	background-color: #e7eaee !important;
 }
-a svg {
+#genesis-content a svg {
 	@apply text-utc-blue-500;
 }
-a:hover svg {
+#genesis-content a:hover svg {
 	@apply text-utc-gold-500;
 }
 .site-container button:disabled,
